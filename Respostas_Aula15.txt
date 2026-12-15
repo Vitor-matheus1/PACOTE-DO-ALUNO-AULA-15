@@ -1,0 +1,26 @@
+EXERCÍCIOS DE COMPREENSÃO - AULA 15 (UC12 - TURMA 14330)
+Aluno: Vitor Matheus Menezes de Araújo
+
+1. Diferença entre Classe e Objeto:
+A classe é o molde, projeto ou estrutura que define quais características (atributos) e comportamentos (métodos) uma entidade terá. O objeto é a instância concreta criada a partir desse molde, possuindo seus próprios valores na memória.
+
+2. Por que a POO surgiu:
+Surgiu para resolver o problema da desorganização, duplicação de dados e dificuldade de manutenção em sistemas grandes, onde gerenciar milhares de variáveis e listas soltas gerava alto risco de erros.
+
+3. O que são atributos:
+São as variáveis declaradas dentro de uma classe que representam as características ou propriedades de um objeto (ex: nome, preço, estoque).
+
+4. O que são métodos:
+São as funções ou ações declaradas dentro de uma classe que representam os comportamentos que o objeto pode executar (ex: vender, repor estoque).
+
+5. O que é encapsulamento:
+É o mecanismo de proteção dos dados internos de um objeto, restringindo o acesso direto aos atributos e liberando a manipulação apenas por meio de métodos controlados.
+
+6. Benefícios do encapsulamento:
+Protege as informações contra alterações indevidas, aumenta a segurança do sistema, facilita a manutenção e melhora a organização do código.
+
+7. O que é um construtor:
+É um método especial executado automaticamente no momento em que um objeto é instanciado (new), garantindo que ele já nasça com seus dados essenciais devidamente inicializados.
+
+8. Diferença entre atributo público e privado:
+Um atributo public pode ser lido e alterado livremente por qualquer outra classe do sistema. Já um atributo private fica visível e acessível apenas dentro da própria classe onde foi declarado, exigindo métodos get e set para interação externa.
